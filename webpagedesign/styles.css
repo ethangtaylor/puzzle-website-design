@@ -1,0 +1,160 @@
+body {
+    font-family : Georgia, 'Times New Roman', Times, serif;
+    font-size : medium;
+    background-color: #366c4d;
+    margin : 0px;
+}
+img {
+    display: inline-block;
+    margin-right: 10.25%;
+    margin-left: -5%;
+    border-radius:5%;
+}
+
+h1 {
+    color : #853d0d;
+}
+h2 {
+    background-color:#c86107 ;
+    background-size: contain;
+    border:#0000ff00 transparent 1px;
+    border-radius: 5px;
+    padding-left: 0.5%;
+    background-position: top left;
+}
+#content h3 {
+    background-color: #074b32;
+    color: #366c4d;
+}
+a:link {
+    color : #dc690c;
+    text-decoration: none;
+    background-repeat: repeat-x;
+}
+#navigation li:hover {
+    background-color: rgb(14, 126, 57);
+}
+#navigation li a:hover{
+    color: rgb(207, 110, 6);
+}
+a:visited {
+    color : #af6d11;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+#content {
+    float: left;
+    width: 62%;
+    margin-left: 3%;
+    
+}
+#links {
+    float:right;
+    background-color: #065b4e;
+    background-size: contain;
+    width: 32%;
+    margin-top: 2.1%;
+    margin-right: 1%;
+    background-repeat: repeat-x;
+    border: wheat solid 3px;
+    border-radius: 45%;
+}
+#links h3 {
+    text-align: center;
+}
+#links li {
+    padding-bottom: 5%;
+    margin-left: 2%;
+}
+#navigation {
+    float: right;
+    background-color: #99430a;
+    width: 32%;
+    margin-top: 2.1%;
+    margin-right: 1%;
+    background-repeat: repeat-x;
+    border: #d87708 solid 3px;
+    border-radius: 8%;
+}
+#navigation ul {
+    list-style-type: none;
+    padding-top: 0.5em;
+    padding-left: 0;
+    margin: 0;
+}
+#navigation h2{
+    text-align: center;
+    color : #853d0d;
+    border-bottom: #c86107 solid 1px;
+    border-radius: 0px;
+}
+#navigation li {
+    padding-bottom: 0.5em;
+    background-color:#c86107 ;
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+#navigation a:link {
+    color: #853d0d;
+    text-decoration: none;
+    background-repeat: repeat-x;
+}
+#navigation a:visited {
+    color:#853d0d;
+    text-decoration: none;
+}
+#navigation a:hover {
+    text-decoration: underline;
+}
+#siteinfo {
+    clear: both;
+    margin-left: 3%;
+    
+}
+#Title {
+    background-image: url('images/gradient.png');
+    background-size: cover; 
+    background-color: #479469;
+    text-align:center;
+    background-position : bottom left;
+    background-repeat : repeat-x;
+    font-family : Georgia, serif;
+    font-size : 0.75em;
+    margin-bottom : 0px;
+    margin-top : 0px;
+    padding-bottom : 0.75em;
+    padding-left : 3%;
+    padding-top : 0.25em
+
+}
+#image {
+    text-align: center;
+}
+#image p {
+    text-align: left;
+}
+#image img {
+    margin-left: -2%;
+}
+#colorcontent p {
+    text-align: left;
+    
+}
+#colorcontent {
+    float: left;
+    width: 62%;
+    margin-left: 3%;
+}
+@media only screen and (max-width: 850px) {
+    body {
+        font-size: small;
+    }
+}
+#content li {
+    margin-bottom: 2%;
+}
+#content figure {
+    text-align: center;
+}
